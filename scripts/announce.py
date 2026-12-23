@@ -29,9 +29,11 @@ def post(webhook, content):
         data=json.dumps({"content": content, "allowed_mentions": {"parse": []}}).encode("utf-8"),
         headers={"Content-Type": "application/json", "User-Agent": "scarlett-plugins/1.0"},
     )
-    with urllib.request.urlopen(request, timeout=30):
-        pass
-
+    try:
+        with urllib.request.urlopen(request, timeout=30):
+            pass
+    except urllib.error.HTTPError as exc:
+        sys.exit(f"Discord returned {exc.code}: {exc.read().decode(errors='replace')}")
 
 def main():
     webhook = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
