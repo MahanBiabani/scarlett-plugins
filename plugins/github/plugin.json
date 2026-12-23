@@ -3,7 +3,7 @@
     "name": "GitHub",
     "version": "1.0.0",
     "description": "Full access to your GitHub account: repositories, files, issues, pull requests, CI runs and the whole REST API.",
-    "author": "Scarlett",
+    "author": "MahanBiabani",
     "frontend": [],
     "python_dependencies": [
         "requests",
