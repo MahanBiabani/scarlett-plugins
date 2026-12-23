@@ -4,7 +4,7 @@
     {
       "id": "github",
       "name": "GitHub",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Full access to your GitHub account: repositories, files, issues, pull requests, CI runs and the whole REST API.",
       "author": "MahanBiabani",
       "permissions": [
@@ -15,8 +15,8 @@
         "python-dotenv"
       ],
       "npm_dependencies": {},
-      "url": "https://raw.githubusercontent.com/MahanBiabani/scarlett-plugins/main/dist/github-1.0.0.splugin",
-      "sha256": "1c273b236313a1b9752cc5510bf6e3df66a0d364cb3eb2cdb13ef7d0d25d7006"
+      "url": "https://raw.githubusercontent.com/MahanBiabani/scarlett-plugins/main/dist/github-1.0.1.splugin",
+      "sha256": "fcd2ac3c3695a9be11251270c05a8b93693db6d0b3305231c325ed56ae166b24"
     }
   ]
 }
