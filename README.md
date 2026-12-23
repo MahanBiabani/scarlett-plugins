@@ -24,8 +24,6 @@ scarlett-cli install <source> [flags]
 
 #### Flags:
 - `--verified`: Specifies that the source is a verified plugin name from the index.
-- `--proxy`: Routes the download through `proxychains4` (Linux/macOS only).
-- `--skip-playwright`: Skips the installation of Playwright dependencies.
 
 ### Platform Instructions
 
