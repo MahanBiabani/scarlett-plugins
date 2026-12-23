@@ -31,3 +31,12 @@ jobs:
           git add dist index.json
           git diff --cached --quiet || git commit -m "Update plugin index"
           git push
+      - run: python3 scripts/announce.py
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+      - if: always()
+        run: |
+          if [ -f announced.json ]; then
+            git add announced.json
+            git diff --cached --quiet || { git commit -m "chore: record announced plugins" && git push; }
+          fi
