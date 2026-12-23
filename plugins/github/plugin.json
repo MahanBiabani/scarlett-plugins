@@ -1,0 +1,16 @@
+{
+    "id": "github",
+    "name": "GitHub",
+    "version": "1.0.0",
+    "description": "Full access to your GitHub account: repositories, files, issues, pull requests, CI runs and the whole REST API.",
+    "author": "Scarlett",
+    "frontend": [],
+    "python_dependencies": [
+        "requests",
+        "python-dotenv"
+    ],
+    "npm_dependencies": {},
+    "permissions": [
+        "network"
+    ]
+}

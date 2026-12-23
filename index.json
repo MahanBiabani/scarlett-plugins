@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "plugins": [
+    {
+      "id": "github",
+      "name": "GitHub",
+      "version": "1.0.0",
+      "description": "Full access to your GitHub account: repositories, files, issues, pull requests, CI runs and the whole REST API.",
+      "author": "Scarlett",
+      "permissions": [
+        "network"
+      ],
+      "python_dependencies": [
+        "requests",
+        "python-dotenv"
+      ],
+      "npm_dependencies": {},
+      "url": "https://raw.githubusercontent.com/MahanBiabani/scarlett-plugins/main/dist/github-1.0.0.splugin",
+      "sha256": "6b04b523fc1b8fefeb67b9f443e990e36833a84230afaab7adafbe41a9763725"
+    }
+  ]
+}
